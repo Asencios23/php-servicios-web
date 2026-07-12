@@ -30,6 +30,7 @@ class ClientesModel
 
         return $stmt->fetch(PDO::FETCH_ASSOC);
     }
+    
 
     public static function postCliente($datos)
     {

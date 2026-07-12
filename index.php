@@ -27,6 +27,20 @@ switch ($url[0]) {
 
         break;
 
+
+    case "vehiculos":
+
+            require_once __DIR__ . "/routes/vehiculos.php";
+            
+        break;
+
+    case "ordenes":
+
+            require_once __DIR__ . "/routes/ordenes.php";   
+
+        break;
+
+
     default:
 
         echo json_encode([
